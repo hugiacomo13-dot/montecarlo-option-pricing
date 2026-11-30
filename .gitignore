@@ -1,0 +1,12 @@
+# Ambiente virtuale
+.venv/
+
+# File generati da Python e Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Libri e PDF: mai su GitHub
+*.pdf
